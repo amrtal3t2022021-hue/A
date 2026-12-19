@@ -1,0 +1,6 @@
+{
+  "name": "Dead Sector 19",
+  "description": "First-person 2.5D Cold War bunker zombies shooter with Story Escape, LAN co-op, Grief versus mode, and full touch control customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
